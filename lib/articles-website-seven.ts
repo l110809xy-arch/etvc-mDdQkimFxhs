@@ -243,16 +243,16 @@ export const sevenWebsiteArticles: Article[] = [
       },
       {
         q: L(
-          "读完三年制课程，学校会“包分配”或“保证就业”吗？",
-          "Does the college guarantee a job after the three-year programme?",
-          "ຈົບຫຼັກສູດ 3 ປີແລ້ວ ວິທະຍາໄລຮັບປະກັນວຽກເຮັດບໍ່?",
-          "3년 과정을 마치면 학교가 취업을 보장하나요?",
+          "读完三年制课程后，学校在就业方面提供哪些支持？",
+          "What support does the college provide for employment after the three-year programme?",
+          "ຫຼັງຈົບຫຼັກສູດ 3 ປີ ວິທະຍາໄລໃຫ້ການສະໜັບສະໜູນດ້ານການເຮັດວຽກແນວໃດ?",
+          "3년 과정을 마친 후 학교는 취업 관련 어떤 지원을 제공하나요?",
         ),
         a: L(
-          "学校坚持真实办学的原则，不作这类不可核实的承诺，但会通过三年系统课程、AI 实用技能训练及企业实习机制，扎实培养学生的职场竞争力。",
-          "The college does not make promises it cannot verify. Instead it builds employability through three years of structured courses, practical AI skills and a company internship.",
-          "ວິທະຍາໄລຍຶດໝັ້ນຫຼັກການເຮັດວຽກດ້ວຍຄວາມຈິງ ບໍ່ສັນຍາໃນສິ່ງທີ່ກວດສອບບໍ່ໄດ້ ແຕ່ຈະສ້າງຄວາມສາມາດໃຫ້ນັກຮຽນຜ່ານຫຼັກສູດ 3 ປີ, ທັກສະ AI ທີ່ໃຊ້ໄດ້ ແລະ ການຝຶກງານໃນທຸລະກິດ.",
-          "학교는 검증할 수 없는 약속을 하지 않고, 3년 체계 교육, 실용적인 AI 역량 훈련, 기업 실습을 통해 취업 경쟁력을 키웁니다.",
+          "学校不承诺具体的录用结果，但会通过三年系统课程、AI 实用技能训练及企业实习机制，扎实培养学生的职场竞争力。",
+          "The college does not promise specific hiring outcomes. Instead it builds employability through three years of structured courses, practical AI skills and a company internship.",
+          "ວິທະຍາໄລບໍ່ສັນຍາຜົນການຈ້າງທີ່ເຈາະຈົງ ແຕ່ຈະສ້າງຄວາມສາມາດໃຫ້ນັກຮຽນຜ່ານຫຼັກສູດ 3 ປີ, ທັກສະ AI ທີ່ໃຊ້ໄດ້ ແລະ ການຝຶກງານໃນທຸລະກິດ.",
+          "학교는 구체적인 채용 결과를 약속하지 않습니다. 대신 3년 체계 교육, 실용적인 AI 역량 훈련, 기업 실습을 통해 취업 경쟁력을 키웁니다.",
         ),
       },
     ],
@@ -439,16 +439,16 @@ export const sevenWebsiteArticles: Article[] = [
       },
       {
         q: L(
-          "学校有提供企业实习机会吗？毕业后“包分配”吗？",
-          "Does the college offer company internships? Does it guarantee jobs after graduation?",
-          "ມີການຝຶກງານໃນທຸລະກິດບໍ່? ຈົບແລ້ວຮັບປະກັນວຽກບໍ່?",
-          "기업 인턴십이 있나요? 졸업 후 취업을 보장하나요?",
+          "学校有提供企业实习机会吗？毕业后的就业支持有哪些？",
+          "Does the college offer company internships? What support does it provide after graduation?",
+          "ມີການຝຶກງານໃນທຸລະກິດບໍ່? ຫຼັງຈົບມີການສະໜັບສະໜູນດ້ານວຽກເຮັດງານທຳແນວໃດ?",
+          "기업 인턴십이 있나요? 졸업 후 취업 지원은 어떤가요?",
         ),
         a: L(
-          "三年制完整培养体系中包含企业实习环节，帮助学生提前适应职场。但学校严格遵守真实办学原则，不作这类不可核实的承诺，而是通过扎实的能力培养与实习机制助力学生就业。",
-          "The full three-year programme includes a company internship to help students adjust to the workplace. The college does not make promises it cannot verify; it supports employment through solid skills training and internships.",
-          "ຫຼັກສູດ 3 ປີມີການຝຶກງານໃນທຸລະກິດ ເພື່ອໃຫ້ນັກຮຽນຄຸ້ນກັບບ່ອນເຮັດວຽກລ່ວງໜ້າ. ແຕ່ວິທະຍາໄລບໍ່ສັນຍາໃນສິ່ງທີ່ກວດສອບບໍ່ໄດ້ ແລະ ຊ່ວຍນັກຮຽນຫາວຽກດ້ວຍການສ້າງທັກສະ ແລະ ການຝຶກງານ.",
-          "3년 과정에는 직장 적응을 돕는 기업 인턴십이 포함됩니다. 다만 학교는 검증할 수 없는 약속을 하지 않고, 탄탄한 역량 교육과 실습으로 취업을 돕습니다.",
+          "三年制完整培养体系中包含企业实习环节，帮助学生提前适应职场。学校不承诺具体的录用结果，而是通过扎实的能力培养与实习机制支持学生就业。",
+          "The full three-year programme includes a company internship to help students adjust to the workplace. The college does not promise specific hiring outcomes; it supports employment through solid skills training and internships.",
+          "ຫຼັກສູດ 3 ປີມີການຝຶກງານໃນທຸລະກິດ ເພື່ອໃຫ້ນັກຮຽນຄຸ້ນກັບບ່ອນເຮັດວຽກລ່ວງໜ້າ. ວິທະຍາໄລບໍ່ສັນຍາຜົນການຈ້າງທີ່ເຈາະຈົງ ແຕ່ສະໜັບສະໜູນການເຮັດວຽກດ້ວຍການສ້າງທັກສະ ແລະ ການຝຶກງານ.",
+          "3년 과정에는 직장 적응을 돕는 기업 인턴십이 포함됩니다. 학교는 구체적인 채용 결과를 약속하지 않고, 탄탄한 역량 교육과 실습으로 취업을 돕습니다.",
         ),
       },
       {
@@ -1834,10 +1834,10 @@ export const sevenWebsiteArticles: Article[] = [
       {
         type: "p",
         text: L(
-          "家长和企业都关心“毕业生去了哪里”。这里要说明白：学校的毕业生去向有统计口径，但对外发布前要以校方确认的信息为准。在没有确认之前，不编造去向数字，也不发布薪资数字——这些都需要可靠依据。",
-          "Parents and employers both ask where graduates go. To be clear: the college has a statistical basis for graduate destinations, but anything published externally must be confirmed by the college first. Until then, no destination figures and no salary figures are published — both require reliable evidence.",
-          "ພໍ່ແມ່ ແລະ ທຸລະກິດລ້ວນສົນໃຈວ່າ 'ຜູ້ຈົບໄປໃສ'. ຂໍອະທິບາຍໃຫ້ຊັດ: ວິທະຍາໄລມີຫຼັກການສະຖິຕິກ່ຽວກັບຈຸດໝາຍຂອງຜູ້ຈົບ ແຕ່ກ່ອນເຜີຍແຜ່ຕ້ອງຖືຂໍ້ມູນທີ່ວິທະຍາໄລຢືນຢັນເປັນຫຼັກ. ກ່ອນຢືນຢັນ ຈະບໍ່ແຕ່ງຕົວເລກຈຸດໝາຍ ຫຼື ຕົວເລກລາຍໄດ້ — ທັງສອງຕ້ອງມີຫຼັກຖານເຊື່ອຖືໄດ້.",
-          "학부모와 기업 모두 '졸업생이 어디로 가는가'를 궁금해합니다. 분명히 말씀드리면, 학교는 졸업생 진로에 대한 집계 기준이 있지만 대외 공개 전에는 학교가 확인한 정보를 기준으로 해야 합니다. 확인되지 않은 진로 수치나 급여 수치는 게시하지 않습니다. 두 가지 모두 신뢰할 만한 근거가 필요하기 때문입니다.",
+          "家长和企业都关心毕业生去了哪里。学校目前不公布毕业生去向和收入的具体数字，因为未经核实的数字容易误导判断；学校能确认并说清楚的是课程、企业实习和能力培养方式，家庭可以据此作出判断。",
+          "Parents and employers both ask where graduates go. The college does not publish specific figures on graduate destinations or income, because unverified numbers can mislead. What it can confirm is the curriculum, company internships and how skills are developed — enough for families to make their own judgment.",
+          "ພໍ່ແມ່ ແລະ ທຸລະກິດລ້ວນສົນໃຈວ່າ 'ຜູ້ຈົບໄປໃສ'. ວິທະຍາໄລຍັງບໍ່ເຜີຍຕົວເລກສະເພາະກ່ຽວກັບຈຸດໝາຍ ຫຼື ລາຍໄດ້ຂອງຜູ້ຈົບ ເພາະຕົວເລກທີ່ບໍ່ໄດ້ກວດສອບອາດເຮັດໃຫ້ເຂົ້າໃຈຜິດ. ສິ່ງທີ່ຢືນຢັນ ແລະ ອະທິບາຍໄດ້ຊັດແມ່ນຫຼັກສູດ, ການຝຶກງານໃນທຸລະກິດ ແລະ ວິທີສ້າງທັກສະ ເຊິ່ງຄອບຄົວສາມາດໃຊ້ຕັດສິນໃຈໄດ້.",
+          "학부모와 기업 모두 '졸업생이 어디로 가는가'를 궁금해합니다. 학교는 졸업생의 진로와 소득에 대한 구체적인 수치를 공개하지 않습니다. 확인되지 않은 수치는 오해를 불러일으킬 수 있기 때문입니다. 학교가 확인하여 설명할 수 있는 것은 교육과정, 기업 실습, 역량 개발 방식이며 학부모가 이를 근거로 판단할 수 있습니다.",
         ),
       },
       {
@@ -1898,7 +1898,7 @@ export const sevenWebsiteArticles: Article[] = [
       },
       {
         q: L("毕业生去了哪里？", "Where do graduates go?", "ຜູ້ຈົບໄປໃສແດ່?", "졸업생은 어디로 가나요?"),
-        a: L("以校方确认的统计口径为准，未确认前不发布数字。", "Follow the college's confirmed statistical basis; no figures are published before confirmation.", "ຖືຫຼັກການສະຖິຕິທີ່ວິທະຍາໄລຢືນຢັນເປັນຫຼັກ ກ່ອນຢືນຢັນບໍ່ເຜີຍຕົວເລກ.", "학교가 확인한 집계 기준을 따릅니다. 확인 전에는 수치를 공개하지 않습니다."),
+        a: L("学校目前不公布毕业生的具体去向数字，因为未经核实的数字容易误导。", "The college does not currently publish specific figures on graduate destinations, because unverified numbers can mislead.", "ວິທະຍາໄລຍັງບໍ່ເຜີຍຕົວເລກສະເພາະກ່ຽວກັບຈຸດໝາຍຂອງຜູ້ຈົບ ເພາະຕົວເລກທີ່ບໍ່ໄດ້ກວດສອບອາດເຮັດໃຫ້ເຂົ້າໃຈຜິດ.", "학교는 졸업생의 구체적인 진로 수치를 현재 공개하지 않습니다. 확인되지 않은 수치는 오해를 불러일으킬 수 있기 때문입니다."),
       },
       {
         q: L("毕业后的收入水平如何？", "What is the income level after graduation?", "ລາຍໄດ້ຫຼັງຈົບເປັນແນວໃດ?", "졸업 후 소득 수준은 어떤가요?"),
