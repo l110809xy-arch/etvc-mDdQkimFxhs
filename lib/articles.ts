@@ -18,6 +18,7 @@
 import { L, type Locale, type Localized } from "./i18n";
 import { ARTICLE_SLUGS } from "./article-slugs";
 import { admissions, contact, welfare } from "./content";
+import { sevenWebsiteArticles } from "./articles-website-seven";
 
 export type ArticleBlock =
   | { type: "h2"; text: Localized }
@@ -646,6 +647,11 @@ export const articles: Article[] = [
     ],
     related: ["etvc-tuition", "how-to-apply-etvc"],
   },
+
+  // ─────────────────────────────────────────────────────────────
+  // 5–11. 2026-11-30 上线的七篇官网长文（数据见 articles-website-seven.ts）
+  // ─────────────────────────────────────────────────────────────
+  ...sevenWebsiteArticles,
 ];
 
 /** 按 slug 取文章 */

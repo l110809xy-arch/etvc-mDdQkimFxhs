@@ -14,6 +14,13 @@ export const ARTICLE_SLUGS = [
   "etvc-scholarships",
   "how-to-apply-etvc",
   "business-chinese-in-laos",
+  "business-chinese-vs-general-chinese",
+  "what-is-etvc",
+  "class-schedule",
+  "business-chinese-curriculum",
+  "tuition-total-and-instalments",
+  "application-documents",
+  "after-graduation-paths",
 ] as const;
 
 export type ArticleSlug = (typeof ARTICLE_SLUGS)[number];
