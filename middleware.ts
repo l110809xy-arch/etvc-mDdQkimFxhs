@@ -9,7 +9,12 @@ import { ARTICLE_SLUG_SET } from "@/lib/article-slugs";
  * 「某个未知路径第一次被访问」时会先返回 200 的静态壳、再流式输出 404 内容，
  * 也就是软 404 —— 对搜索引擎不友好。这里在路由层直接判定，任何情况下都是真 404。
  */
-const KNOWN_FIRST_SEGMENT = new Set<string>([...locales, "admin", "blog"]);
+const KNOWN_FIRST_SEGMENT = new Set<string>([
+  ...locales,
+  "admin",
+  "blog",
+  "programs",
+]);
 
 const NOT_FOUND_HTML = `<!DOCTYPE html>
 <html lang="zh-CN">

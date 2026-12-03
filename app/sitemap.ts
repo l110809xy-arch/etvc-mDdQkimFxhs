@@ -1,11 +1,14 @@
 import type { MetadataRoute } from "next";
 import { articles } from "@/lib/articles";
 import { locales, localeMeta, localePath } from "@/lib/i18n";
+import { graphicMediaDesign as gmd } from "@/lib/programs";
 import {
   absoluteUrl,
   articleIndexPath,
   articlePath,
   languageAlternates,
+  programAlternates,
+  programPath,
 } from "@/lib/seo";
 
 /**
@@ -73,5 +76,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   );
 
-  return [...homePages, ...indexPages, ...articlePages];
+  /** 专业介绍页：四语各一条，优先级高于普通文章（招生决策的关键落地页） */
+  const programLanguages = programAlternates(gmd.slug);
+  const programPages: MetadataRoute.Sitemap = locales.map((locale) => ({
+    url: absoluteUrl(programPath(locale, gmd.slug)),
+    lastModified,
+    changeFrequency: "monthly" as const,
+    priority: locale === "zh" ? 0.85 : 0.75,
+    alternates: { languages: programLanguages },
+    images: [absoluteUrl("/images/og-cover.jpg")],
+  }));
+
+  return [...homePages, ...programPages, ...indexPages, ...articlePages];
 }

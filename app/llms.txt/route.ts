@@ -105,6 +105,8 @@ college; check the latest notice on the website before quoting a deadline.
 - [Home (English)](${SITE_URL}/en): English home page
 - [Home (Korean)](${SITE_URL}/ko): 한국어 홈페이지
 - [FAQ](${SITE_URL}/#faq): admissions and study questions answered in four languages
+- [Graphic and Media Design programme](${SITE_URL}/en/programs/graphic-media-design): three-year
+  Level 5 curriculum, 26 modules, 4,096 study hours including 1,152 hours of in-company internship
 - [Q&A index](${SITE_URL}/blog): answer-first articles on tuition, scholarships and applications
 - [Sitemap](${SITE_URL}/sitemap.xml)
 

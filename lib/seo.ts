@@ -671,3 +671,145 @@ export function buildArticleIndexMetadata(locale: Locale): Metadata {
     ],
   };
 }
+
+// ───────────────────────────────────────────────────────────────
+// 专业介绍页（/programs/<slug>）
+// 与首页、文章列表同一套规则：中文占根路径，其余语言带前缀；
+// 四种语言互相声明 hreflang，避免被当成重复内容。
+// ───────────────────────────────────────────────────────────────
+
+export function programPath(locale: Locale, slug: string): string {
+  return locale === "zh" ? `/programs/${slug}` : `/${locale}/programs/${slug}`;
+}
+
+/** 专业页的 hreflang 映射 */
+export function programAlternates(slug: string): Record<string, string> {
+  const map: Record<string, string> = {};
+  for (const code of locales) {
+    map[localeMeta[code].htmlLang] = absoluteUrl(programPath(code, slug));
+  }
+  map["x-default"] = absoluteUrl(programPath("zh", slug));
+  return map;
+}
+
+const programCopy: Record<Locale, { title: string; description: string }> = {
+  zh: {
+    title: "平面设计与媒体设计专业｜高等职业教育第 5 级（12+3）| 民族职业技术学院 ETVC",
+    description:
+      "ETVC 平面设计与媒体设计专业：三年制高职第 5 级课程，26 个教学模块、4,096 学时，含 1,152 学时企业实习。涵盖摄影、印刷媒体设计、二维动画、网页与界面设计、网络广告与包装设计。",
+  },
+  en: {
+    title: "Graphic and Media Design | Level 5 (12+3) | ETVC Vientiane",
+    description:
+      "ETVC's Graphic and Media Design programme: three years at Level 5, 26 modules and 4,096 study hours including 1,152 hours of internship — photography, print, 2D animation, web and app design, online ads and packaging.",
+  },
+  lo: {
+    title: "ການອອກແບບກຣາຟິກ ແລະ ສື່ | ລະດັບ 5 (12+3) | ETVC",
+    description:
+      "ສາຂາການອອກແບບກຣາຟິກ ແລະ ສື່ ຂອງ ETVC: ຮຽນ 3 ປີ ລະດັບ 5, 26 ມອດູນ, 4.096 ຊົ່ວໂມງ ລວມການຝຶກງານ 1.152 ຊົ່ວໂມງ.",
+  },
+  ko: {
+    title: "그래픽·미디어 디자인 전공 | 5급(12+3) | ETVC 비엔티안",
+    description:
+      "ETVC 그래픽·미디어 디자인 전공: 3년제 5급 과정, 26개 모듈, 총 4,096시간(현장 실습 1,152시간 포함). 사진, 인쇄, 2D 애니메이션, 웹·앱 디자인, 온라인 광고, 패키지 디자인.",
+  },
+};
+
+export function buildProgramMetadata(locale: Locale, slug: string): Metadata {
+  const copy = programCopy[locale];
+  const url = absoluteUrl(programPath(locale, slug));
+
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: copy.title,
+    description: copy.description,
+    alternates: {
+      canonical: url,
+      languages: programAlternates(slug),
+    },
+    openGraph: {
+      type: "website",
+      siteName: school.name[locale],
+      title: copy.title,
+      description: copy.description,
+      url,
+      images: [
+        {
+          url: absoluteUrl("/images/og-cover.jpg"),
+          width: 1200,
+          height: 630,
+          type: "image/jpeg",
+          alt: school.name[locale],
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: copy.title,
+      description: copy.description,
+      images: [absoluteUrl("/images/og-cover.jpg")],
+    },
+    robots: { index: true, follow: true },
+  };
+}
+
+/** 专业页的 JSON-LD：Course + BreadcrumbList */
+export function buildProgramJsonLd(
+  locale: Locale,
+  program: { slug: string; name: string; description: string },
+) {
+  const url = absoluteUrl(programPath(locale, program.slug));
+  const orgId = `${SITE_URL}/#organization`;
+  const websiteId = `${SITE_URL}/#website`;
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Course",
+        "@id": `${url}#course`,
+        name: program.name,
+        description: program.description,
+        url,
+        inLanguage: localeMeta[locale].htmlLang,
+        provider: { "@id": orgId },
+        educationalCredentialAwarded: "TVET technician diploma, Level 5 (12+3)",
+        timeRequired: "P3Y",
+        teaches: [
+          "Photography",
+          "Print media design",
+          "2D animation",
+          "Exhibition design",
+          "Web design",
+          "App interface design",
+          "Online advertising design",
+          "Packaging design",
+        ],
+        hasCourseInstance: {
+          "@type": "CourseInstance",
+          courseMode: "full-time",
+          courseWorkload: "PT3370H",
+          location: { "@id": orgId },
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumb`,
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: school.name[locale],
+            item: absoluteUrl(localePath(locale)),
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: program.name,
+            item: url,
+          },
+        ],
+      },
+    ],
+  };
+}

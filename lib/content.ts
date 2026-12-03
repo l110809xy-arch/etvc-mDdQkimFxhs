@@ -691,6 +691,16 @@ export const footer = {
       links: [
         { label: L("三年制高职课程", "Higher Diploma", "ຫຼັກສູດ 3 ປີ", "3년제 과정"), href: "#academics" },
         { label: L("第一学年课程", "Year 1 curriculum", "ແຜນການຮຽນ ປີທີ 1", "1학년 교육과정"), href: "#academics" },
+        // 站内页面（非锚点）：由 SiteFooter 自动补语言前缀
+        {
+          label: L(
+            "平面设计与媒体设计专业",
+            "Graphic & Media Design",
+            "ສາຂາອອກແບບກຣາຟິກ ແລະ ສື່",
+            "그래픽·미디어 디자인",
+          ),
+          href: "/programs/graphic-media-design",
+        },
         { label: L("学费标准", "Tuition", "ຄ່າທຳນຽມ", "등록금"), href: "#admission" },
         { label: L("奖学金", "Scholarships", "ທຶນການສຶກສາ", "장학금"), href: "#welfare" },
       ],

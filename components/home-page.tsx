@@ -24,6 +24,7 @@ import {
   ui,
   welfare,
 } from "@/lib/content";
+import { graphicMediaDesign, programUi } from "@/lib/programs";
 
 type ContactLine = { text: string; lang: string; tel?: string };
 type ContactItem = {
@@ -172,7 +173,10 @@ function About() {
 
 /** 文档 2.3 Academics */
 function Academics() {
-  const { t } = useLocale();
+  const { locale, t } = useLocale();
+  // 专业页是站内页面（不是首页锚点），必须自己拼语言前缀
+  const programHref = `/programs/${graphicMediaDesign.slug}`;
+  const programFullHref = locale === "zh" ? programHref : `/${locale}${programHref}`;
 
   return (
     <section id="academics" className="border-y border-pine/10 bg-paper-2 py-20 md:py-28">
@@ -241,6 +245,31 @@ function Academics() {
             </div>
           </Reveal>
         </div>
+
+        {/* 专业入口：课程板块里唯一的站内页面链接，避免访客只看得到三年制总览 */}
+        <a
+          href={programFullHref}
+          className="group mt-12 flex flex-col gap-5 border border-pine/12 bg-paper px-6 py-6 transition-colors hover:border-pine/30 md:flex-row md:items-center md:justify-between md:px-8 md:py-7"
+        >
+          <div className="min-w-0">
+            <p className="text-[10px] font-medium tracking-[0.24em] text-cinnabar">
+              {t(programUi.programmeLabel)}
+            </p>
+            <p className="mt-2 font-serif text-[18px] leading-snug text-pine md:text-[21px]">
+              {t(graphicMediaDesign.title)}
+            </p>
+            <p className="mt-2 text-[12px] leading-relaxed text-ink-soft/85">
+              {t(graphicMediaDesign.level)}
+            </p>
+          </div>
+          <span className="inline-flex shrink-0 items-center gap-2 text-[12.5px] text-cinnabar">
+            {t(programUi.viewProgram)}
+            <Icon
+              name="arrowUpRight"
+              className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+            />
+          </span>
+        </a>
       </div>
     </section>
   );

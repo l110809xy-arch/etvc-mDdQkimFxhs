@@ -21,7 +21,8 @@ type IconName =
   | "mountain"
   | "chat"
   | "send"
-  | "spark";
+  | "spark"
+  | "download";
 
 const paths: Record<IconName, ReactNode> = {
   admission: (
@@ -118,6 +119,13 @@ const paths: Record<IconName, ReactNode> = {
     <>
       <path d="M12 3.5 13.7 9l5.5 1.7-5.5 1.7L12 18l-1.7-5.6L4.8 10.7 10.3 9 12 3.5Z" />
       <path d="M18.5 15.5l.7 2.1 2.1.7-2.1.7-.7 2.1-.7-2.1-2.1-.7 2.1-.7.7-2.1Z" />
+    </>
+  ),
+  download: (
+    <>
+      <path d="M12 4.5v10" />
+      <path d="m8.2 11 3.8 3.8 3.8-3.8" />
+      <path d="M5 19h14" />
     </>
   ),
 };
