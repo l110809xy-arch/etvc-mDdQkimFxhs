@@ -21,6 +21,22 @@ export const ARTICLE_SLUGS = [
   "tuition-total-and-instalments",
   "application-documents",
   "after-graduation-paths",
+  // 最近写的 15 篇（7 中文 + 8 英文），按原文语言直接发布
+  "zh-a12-teaching-language",
+  "zh-d03-after-apply-contact",
+  "zh-h01-admissions-assistant",
+  "zh-h02-application-form",
+  "zh-g01-campus-gallery",
+  "zh-a01-school-motto",
+  "zh-c01-address-contact",
+  "en-a02-when-founded",
+  "en-a05-three-missions",
+  "en-a06-what-ethnic-means",
+  "en-a01-school-motto",
+  "en-b01-zero-beginner",
+  "en-d03-after-you-apply",
+  "en-h02-application-form",
+  "en-g01-campus-gallery",
 ] as const;
 
 export type ArticleSlug = (typeof ARTICLE_SLUGS)[number];

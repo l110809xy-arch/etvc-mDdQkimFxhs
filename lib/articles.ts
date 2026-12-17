@@ -19,6 +19,7 @@ import { L, type Locale, type Localized } from "./i18n";
 import { ARTICLE_SLUGS } from "./article-slugs";
 import { admissions, contact, welfare } from "./content";
 import { sevenWebsiteArticles } from "./articles-website-seven";
+import { recent15Articles } from "./articles-recent-15";
 
 export type ArticleBlock =
   | { type: "h2"; text: Localized }
@@ -652,6 +653,13 @@ export const articles: Article[] = [
   // 5–11. 2026-11-30 上线的七篇官网长文（数据见 articles-website-seven.ts）
   // ─────────────────────────────────────────────────────────────
   ...sevenWebsiteArticles,
+
+  // ─────────────────────────────────────────────────────────────
+  // 12–26. 最近写的 15 篇（数据见 articles-recent-15.ts）。
+  // 中文稿四语槽填中文原文、英文稿填英文原文，按原文语言直接发布。
+  // 顺序必须与 article-slugs.ts 一致。
+  // ─────────────────────────────────────────────────────────────
+  ...recent15Articles,
 ];
 
 /** 按 slug 取文章 */
